@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Решение: регистрация</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: system-ui, sans-serif;
+      background: #e6f4ef;
+      color: #134e4a;
+    }
+
+    .signup {
+      width: 100%;
+      max-width: 360px;
+      padding: 28px 24px 22px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 12px 28px rgba(15, 80, 70, 0.12);
+    }
+
+    .signup__title {
+      margin: 0 0 6px;
+      font-size: 24px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .signup__subtitle {
+      margin: 0 0 24px;
+      font-size: 14px;
+      text-align: center;
+      color: #5f7a74;
+    }
+
+    .signup__field {
+      margin-bottom: 16px;
+    }
+
+    .signup__label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      color: #3f6b64;
+    }
+
+    .signup__input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #b7d4cb;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 16px;
+      background: #fff;
+      color: inherit;
+    }
+
+    .signup__input:focus {
+      outline: none;
+      border-color: #0f766e;
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.2);
+    }
+
+    .signup__row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+
+    .signup__agree {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #3f6b64;
+      cursor: pointer;
+    }
+
+    .signup__link {
+      color: #0f766e;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .signup__link:hover {
+      text-decoration: underline;
+    }
+
+    .signup__submit {
+      display: block;
+      width: 100%;
+      padding: 13px 16px;
+      border: none;
+      border-radius: 8px;
+      background: #0f766e;
+      color: #fff;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .signup__submit:hover {
+      background: #115e59;
+    }
+
+    .signup__submit:focus-visible {
+      outline: 2px solid #0f766e;
+      outline-offset: 2px;
+    }
+
+    .signup__note {
+      margin: 16px 0 0;
+      font-size: 14px;
+      text-align: center;
+      color: #5f7a74;
+    }
+  </style>
+</head>
+<body>
+  <form class="signup" action="#" method="post">
+    <h1 class="signup__title">Регистрация</h1>
+    <p class="signup__subtitle">Кружок веб-дизайна</p>
+
+    <div class="signup__field">
+      <label class="signup__label" for="name">Имя</label>
+      <input class="signup__input" type="text" id="name" name="name" placeholder="Аня" autocomplete="name">
+    </div>
+
+    <div class="signup__field">
+      <label class="signup__label" for="email">Эл. почта</label>
+      <input class="signup__input" type="email" id="email" name="email" placeholder="name@example.com" autocomplete="email">
+    </div>
+
+    <div class="signup__field">
+      <label class="signup__label" for="password">Пароль</label>
+      <input class="signup__input" type="password" id="password" name="password" placeholder="Не короче 8 символов" autocomplete="new-password">
+    </div>
+
+    <div class="signup__row">
+      <label class="signup__agree">
+        <input type="checkbox" name="agree">
+        Согласен с правилами
+      </label>
+      <a class="signup__link" href="#">Читать</a>
+    </div>
+
+    <button class="signup__submit" type="submit">Зарегистрироваться</button>
+
+    <p class="signup__note">
+      Уже есть аккаунт?
+      <a class="signup__link" href="#">Войти</a>
+    </p>
+  </form>
+</body>
+</html>
